@@ -1,5 +1,3 @@
-# UtilBox wiki
-
 You are in the right place for all UtilBox related information including,
 *   Library documentation
 *   Usage examples
